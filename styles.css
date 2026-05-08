@@ -1,0 +1,172 @@
+*{
+     font-family: "Oswald", sans-serif;
+     margin: 0;
+     padding: 0;
+     outline: none;
+     box-sizing: border-box;
+}
+
+
+.div-pai{
+    width: 100vw;
+    height: 100vh;
+}
+
+
+
+
+.container-left{
+    display: inline-block;
+    width: 60%;
+    text-align: left;
+    padding-left: 100px;
+    margin-top: 20%;
+}
+
+
+h1{
+    width: 368px;
+    height: 160px;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 80px;
+    color: #5d5d7d;
+    text-align: left;
+}
+
+p{
+    width: 540px;
+    height: 144px;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 48px;
+    color: #5d5d7d;
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+button{
+    width: 269px;
+    height: 62px;
+    background: #9499ea;
+    border: none;
+    border-radius: 30px;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+button:hover{
+    opacity: .8;
+}
+button:active{
+    opacity: .5;
+}
+
+.container-right{
+    display: inline-block;
+    background-color: rgba(93, 93, 95, .16);
+    width: 40%;
+    height: 100vh;
+    position: absolute;
+}
+
+header{
+    padding-top: 15px;
+}
+
+img{
+    width: 456px;
+    position: relative;
+    top: 10%;
+    right: 132px;
+}
+
+a{
+    width: 59px;
+    height: 41px;
+    font-weight: 400;
+    font-size: 28px;
+    color: #5d5d7d;
+    margin-left: 40px;
+    cursor: pointer;
+}
+
+a:hover{
+    opacity: .8;
+}
+
+a:active{
+    opacity: .5;
+}
+
+.a-mod{
+    opacity: .3;
+}
+
+@media screen and (max-width: 900px) {
+    header{
+        display: none;
+    }
+
+    .container-left{
+        width: 100%;
+        text-align: center;
+        display: block;
+        margin: 0;
+        height: 50%;
+        padding: 50px;
+        padding-bottom: 0px;
+        padding-top: 80px;
+    
+   }
+
+
+    .container-right{
+        width: 100%;
+        position: static;
+        text-align: center;
+        height: 50%;
+    }
+    
+
+
+
+    h1{
+        width: 100%;
+        height: auto;
+        font-size: 36px;
+        line-height: 52px;
+        text-align: center;
+    }
+
+    p{
+        width: 100%;
+        height: auto;
+        font-size: 14px;
+        line-height: 24px;
+        text-align: center;
+        padding-bottom: 10px;
+        margin: 0;
+    }
+
+    button{
+        width: 269px;
+        height: 62px;
+        text-align: center;
+    }
+
+
+    img{
+        width: 100%;
+        height: auto;
+        position: static;
+        padding: 50px 50px 0px 50px;
+    }
+
+
+
+
+}
